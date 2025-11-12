@@ -1,0 +1,26 @@
+[project]
+name = "langchain_test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bs4>=0.0.2",
+    "dashscope>=1.24.9",
+    "gradio>=5.23.1",
+    "html2text>=2025.4.15",
+    "ipykernel>=7.1.0",
+    "langchain>=1.0.3",
+    "langchain-community>=0.4.1",
+    "langchain-deepseek>=1.0.0",
+    "langchain-tavily>=0.2.13",
+    "openai>=2.7.1",
+    "pandas>=2.3.3",
+    "pillow>=11.3.0",
+    "pydantic>=2.12.3",
+    "pymysql>=1.1.2",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "uv>=0.9.7",
+]
